@@ -2,6 +2,8 @@
 
 ## Adding New Dumps
 
+### If you have push access
+
 1. **Capture the dump** using `tools/dump_lib.lua` in GameGuardian (or via Nexus Link).
 
 2. **Compress the dump** with xz at maximum compression:
@@ -22,6 +24,27 @@
    git commit -m "Add <version> <arch> dump"
    git push origin main
    ```
+
+### If you don't have push access (Pull Request)
+
+1. **Fork** this repository on GitHub.
+
+2. **Clone your fork**:
+   ```bash
+   git clone https://github.com/<your-username>/hcr2-dump
+   cd hcr2-dump
+   ```
+
+3. **Follow steps 1-4 above** (capture, compress, place in `dumps/`, update README).
+
+4. **Commit and push to your fork**:
+   ```bash
+   git add dumps/com.fingersoft.hcr2_<version>-<arch>.bin.xz README.md
+   git commit -m "Add <version> <arch> dump"
+   git push origin main
+   ```
+
+5. **Open a Pull Request** from your fork to this repository.
 
 ## Requirements
 

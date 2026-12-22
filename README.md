@@ -6,9 +6,9 @@ A collection of libcocos2dcpp.so memory dumps from Hill Climb Racing 2 (com.fing
 
 | Version | Architecture | File |
 |---------|--------------|------|
-| 1.77.2 | arm64 | com.fingersoft.hcr2_1.77.2-arm64.bin.xz |
-| 1.77.2 | x86_64 | com.fingersoft.hcr2_1.77.2-x86_64.bin.xz |
-| 1.77.0 | arm64 | com.fingersoft.hcr2_1.77.0-arm64.bin.xz |
+| 1.77.2 | arm64 | dumps/com.fingersoft.hcr2_1.77.2-arm64.bin.xz |
+| 1.77.2 | x86_64 | dumps/com.fingersoft.hcr2_1.77.2-x86_64.bin.xz |
+| 1.77.0 | arm64 | dumps/com.fingersoft.hcr2_1.77.0-arm64.bin.xz |
 
 All dumps captured via GameGuardian's gg.dumpMemory() on a live process. Base address is 0x0 for all files.
 
@@ -16,7 +16,7 @@ All dumps captured via GameGuardian's gg.dumpMemory() on a live process. Base ad
 
 ```bash
 # Decompress
-xz -d com.fingersoft.hcr2_1.77.2-arm64.bin.xz
+xz -d dumps/com.fingersoft.hcr2_1.77.2-arm64.bin.xz
 
 # Load into IDA/Ghidra at base address 0x0
 ```

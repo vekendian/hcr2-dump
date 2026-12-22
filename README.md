@@ -21,10 +21,6 @@ xz -d com.fingersoft.hcr2_1.77.2-arm64.bin.xz
 # Load into IDA/Ghidra at base address 0x0
 ```
 
-## Disclaimer
-
-These dumps are for educational and research purposes only. Hill Climb Racing 2 is copyright Fingersoft. Do not use for cheating in online play or violating the game's ToS.
-
 ## License
 
 No license -- all rights reserved by respective owners. This repository exists solely for archival and research access.

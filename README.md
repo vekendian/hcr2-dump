@@ -4,33 +4,21 @@ A collection of libcocos2dcpp.so memory dumps from Hill Climb Racing 2 (com.fing
 
 ## Dumps
 
-| Version | Architecture | Address Range | Size (compressed) | File |
-|---------|--------------|---------------|-------------------|------|
-| 1.77.2 | arm64 | 0x78c5006000-0x78c7613000 | ~8 MB | com.fingersoft.hcr2_1.77.2-arm64_0x78c5006000-0x78c7613000.bin.xz |
-| 1.77.2 | x86_64 | full library | ~8 MB | dumped_lib_1.77.2_x86_64.bin.xz |
-| 1.77.0 | arm64 | 0x71782d6000-0x717a8e3000 | ~8 MB | com.fingersoft.hcr2_1.77.0-arm64_0x71782d6000-0x717a8e3000.bin.xz |
+| Version | Architecture | File |
+|---------|--------------|------|
+| 1.77.2 | arm64 | com.fingersoft.hcr2_1.77.2-arm64.bin.xz |
+| 1.77.2 | x86_64 | com.fingersoft.hcr2_1.77.2-x86_64.bin.xz |
+| 1.77.0 | arm64 | com.fingersoft.hcr2_1.77.0-arm64.bin.xz |
 
-All dumps captured via GameGuardian's gg.dumpMemory() on a live process, preserving runtime relocations and JIT regions.
-
-## Badges
-
-![GitHub repo size](https://img.shields.io/github/repo-size/vekendian/hcr2-dump)
-![GitHub last commit](https://img.shields.io/github/last-commit/vekendian/hcr2-dump)
-![GitHub license](https://img.shields.io/github/license/vekendian/hcr2-dump)
-![Game](https://img.shields.io/badge/Game-Hill%20Climb%20Racing%202-orange)
-![Package](https://img.shields.io/badge/Package-com.fingersoft.hcr2-blue)
-![Architecture](https://img.shields.io/badge/Arch-arm64%20%7C%20x86__64-green)
-![Dumped with](https://img.shields.io/badge/Dumped%20with-GameGuardian%20101.4-red)
+All dumps captured via GameGuardian's gg.dumpMemory() on a live process. Base address is 0x0 for all files.
 
 ## Usage
 
 ```bash
 # Decompress
-xz -d com.fingersoft.hcr2_1.77.2-arm64_0x78c5006000-0x78c7613000.bin.xz
+xz -d com.fingersoft.hcr2_1.77.2-arm64.bin.xz
 
-# Load into IDA/Ghidra at the base address shown in the filename
-# arm64: base = 0x78c5006000
-# x86_64: base = 0x0 (full library dump, relocate as needed)
+# Load into IDA/Ghidra at base address 0x0
 ```
 
 ## Disclaimer

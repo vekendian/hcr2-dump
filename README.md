@@ -8,7 +8,7 @@ A collection of libcocos2dcpp.so memory dumps from Hill Climb Racing 2 (com.fing
 |---------|--------------|---------------|-------------------|------|
 | 1.77.2 | arm64 | 0x78c5006000-0x78c7613000 | ~8 MB | com.fingersoft.hcr2_1.77.2-arm64_0x78c5006000-0x78c7613000.bin.xz |
 | 1.77.2 | x86_64 | full library | ~8 MB | dumped_lib_1.77.2_x86_64.bin.xz |
-| 1.77.0 | arm64 | 0x71782d6000-0x717a8e3000 | ~38 MB (uncompressed) | com.fingersoft.hcr2_1.77.0-arm64_0x71782d6000-0x717a8e3000.bin |
+| 1.77.0 | arm64 | 0x71782d6000-0x717a8e3000 | ~8 MB | com.fingersoft.hcr2_1.77.0-arm64_0x71782d6000-0x717a8e3000.bin.xz |
 
 All dumps captured via GameGuardian's gg.dumpMemory() on a live process, preserving runtime relocations and JIT regions.
 

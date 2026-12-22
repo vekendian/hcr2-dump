@@ -1,4 +1,4 @@
-# Vekendian's HCR2 Dumped Libraries
+# HCR2 Dumps
 
 A collection of libcocos2dcpp.so memory dumps from Hill Climb Racing 2 (com.fingersoft.hcr2), captured at runtime for reverse engineering and modding research.
 

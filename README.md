@@ -24,3 +24,7 @@ xz -d dumps/com.fingersoft.hcr2_1.77.2-arm64.bin.xz
 ## License
 
 No license -- all rights reserved by respective owners. This repository exists solely for archival and research access.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for instructions on adding new dumps.
